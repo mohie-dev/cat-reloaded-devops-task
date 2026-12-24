@@ -1,0 +1,58 @@
+
+# CAT Reloaded - Linux Commands Documentation
+
+# 1. Print current working directory
+pwd
+Displays the current working directory.
+
+# 2. Create directories
+mkdir -p devops-task/{app,logs,scripts}
+Creates the project directory structure.
+
+# 3. Create files
+touch app/index.html
+Creates an empty HTML file.
+
+# 4. List files
+ls -la
+Lists all files, including hidden files, with details.
+
+# 5. Recursive listing
+ls -R
+Lists directories and their contents recursively.
+
+# 6. Copy files
+cp app/index.html logs/index-backup.html
+Copies the HTML file to the logs directory.
+
+# 7. Rename files
+mv app/style.css app/style22.css
+Renames the CSS file.
+
+# 8. Create a symbolic link
+ln -s ../app/index.html logs/index-link.html
+Creates a soft link pointing to the original HTML file.
+
+# 9. Display file content
+cat logs/index-link.html
+Displays the content through the symbolic link.
+
+# 10. Search inside files
+grep -n "Hello" app/index.html
+Searches for Hello and displays the matching line number.
+
+# 11. Network connectivity
+ping -c 4 8.8.8.8
+Tests network connectivity with Google's public DNS server.
+
+# 12. Change directory
+cd ~/devops-task
+Changes the current working directory to the project directory.
+
+# 13. Local DNS mapping
+echo "8.8.8.8 mohie.com" | sudo tee -a /etc/hosts
+Maps the custom domain mohie.com to 8.8.8.8 locally.
+
+# 14. Ping using custom domain
+ping -c 4 mohie.com
+Verifies connectivity to 8.8.8.8 using the mapped domain.

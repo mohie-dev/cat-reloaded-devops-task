@@ -1,0 +1,33 @@
+name: CAT Reloaded CI Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate required files exist
+        run: |
+          test -f app/index.html
+          test -f app/style22.css
+          test -f Dockerfile
+          test -f docker-compose.yml
+          test -f commands.txt
+          echo "All required files are present."
+
+      - name: Validate docker-compose.yml syntax
+        run: |
+          cp .env.example .env
+          docker compose config -q
+          echo "Docker Compose config is valid."
+
+      - name: Build Docker image
+        run: docker build -t cat-reloaded-web:ci .
