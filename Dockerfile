@@ -1,4 +1,3 @@
-
 # Use lightweight Nginx image
 FROM nginx:alpine
 

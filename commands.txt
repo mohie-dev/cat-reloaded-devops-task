@@ -1,4 +1,3 @@
-
 # CAT Reloaded - Linux Commands Documentation
 
 # 1. Print current working directory
