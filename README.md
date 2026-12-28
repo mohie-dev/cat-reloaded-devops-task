@@ -233,8 +233,6 @@ docker compose down
 
 ## Screenshots
 
-> Add your screenshots inside a `screenshots/` folder at the repository root using the filenames below (or adjust the paths to match your files).
-
 ### 1. AWS EC2 Setup & SSH Connection
 ![EC2 SSH Connection](screenshots/01-ec2-ssh.png)
 
